@@ -40,5 +40,4 @@ I design, simulate, and validate electronic circuits and PCBs using open-source 
 
 I'm particularly interested in projects that bridge EDA and artificial intelligence — automated design validation, circuit generation, and building high-quality training datasets from simulation results.
 
-📫 **bradley.s.barroso@gmail.com**  
 🔗 **[LinkedIn](https://linkedin.com/in/bradbarroso)**
